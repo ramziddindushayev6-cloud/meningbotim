@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FastMenu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="java.js" defer></script>
+</head>
+<body>
+    <!-- Admin Panel Tugmasi -->
+    <button id="admin-btn" onclick="openAdmin()">Admin Panel</button>
+
+    <!-- Tilni tanlash menyusi -->
+    <select id="lang-select" onchange="changeLanguage(this.value)">
+        <option value="uz">UZ</option>
+        <option value="ru">RU</option>
+        <option value="en">EN</option>
+    </select>
+
+    <input class="search" id="search-input" type="text" placeholder="Taom nomini yozing..." data-i18n-placeholder="search_placeholder">
+    <header>
+        <h1 class="resto1">RESTO BAR</h1>
+        <p style="color: beige; font-size: 25px;margin: 0;padding: 0;" data-i18n="menu_subtitle">Taomlar Menyusi</p>
+    </header>
+    <div class="FiltersMenu">
+        <button class="menu-button active" onclick="FiltersMenu('all', event)" data-i18n="filter_all">Hammasi</button>
+        <button class="menu-button" onclick="FiltersMenu('foods', event)" data-i18n="filter_foods">Taomlar</button>
+        <button class="menu-button" onclick="FiltersMenu('drinks', event)" data-i18n="filter_drinks">Ichimliklar</button>
+        <button class="menu-button" onclick="FiltersMenu('desserts', event)" data-i18n="filter_desserts">Desert</button>
+        <button class="menu-button" onclick="FiltersMenu('salads', event)" data-i18n="filter_salads">Salad</button>
+        <button class="menu-button" onclick="FiltersMenu('soups', event)" data-i18n="filter_soups">Sous</button>
+        <button class="menu-button" onclick="FiltersMenu('snacks', event)" data-i18n="filter_snacks">Snacklar</button>
+    </div>
+    <main class="menu_grid" id="menu-container">
+        <div class="Ovqatlar01 menu-item" data-category="foods">
+
+<img src="kfc.jpg.jpg" alt="Burger">
+<h3 data-i18n="title_kfc">KFC</h3>
+<p data-i18n="desc_kfc">Tovuq,</p>
+<span class="price">35000 so'm</span>
+<button class="order-btn" data-i18n="order_btn">Buyurtma berish</button>
+            </div>
+<div class="Ichimliklar01 menu-item" data-category="drinks">
+<img src="kofe.jpf.jpg" alt="Kofe">
+<h3 data-i18n="title_coffee">Comichino</h3>
+<p data-i18n="desc_coffee">Tabbiy sut,amerika kofesi</p>
+<span class="price">20 000 so'm</span>
+<button class="order-btn" data-i18n="order_btn">Buyurtma berish</button>
+            </div>
+            <div class="Ovqatlar02 menu-item" data-category="foods">
+<img src="pizza.jpg.jpg" alt="Pizza">
+<h3 data-i18n="title_pizza">Pizza</h3>
+<p data-i18n="desc_pizza">Mazali pishloqli pitsa</p>
+<span class="price">50000 so'm</span>
+<button class="order-btn" data-i18n="order_btn">Buyurtma berish</button>
+            </div>
+                      <div class="Salad01 menu-item" data-category="salads">
+<img src="salad.jgp.jpg" alt="salad">
+<h3 data-i18n="title_salad">Salad</h3>
+<p data-i18n="desc_salad">Yangi uzilgan sabzavotlar</p>
+<span class="price">25 000 so'm</span>
+<button class="order-btn" data-i18n="order_btn">Buyurtma berish</button>
+            </div>
+            <div class="qoshimcha01 menu-item" data-category="foods">
+<img src="shashlik.jpg.jpg" alt="qoshimcha">
+<h3 data-i18n="title_shashlik">shashlik</h3>
+<p data-i18n="desc_shashlik">Qo'y go'shtidan shashlik</p>
+<span class="price">40 000 so'm</span>
+<button class="order-btn" data-i18n="order_btn">Buyurtma berish</button>
+            </div>
+            <div class="sous01 menu-item" data-category="soups">
+<img src="sous.jpg.jpg" alt="sous">
+<h3 data-i18n="title_sous">sous</h3>
+<p data-i18n="desc_sous">Pomidorli achchiq sous</p>
+<span class="price">36 000 so'm</span>
+<button class="order-btn" data-i18n="order_btn">Buyurtma berish</button>
+            </div>
+            <div class="Desert01 menu-item" data-category="desserts">
+<img src="qulupnay.jpg.jpg" alt="desert">
+<h3 data-i18n="title_strawberry">qulupnay</h3>
+<p data-i18n="desc_strawberry">Shirin qulupnayli desert</p>
+<span class="price">85 000 so'm</span>
+<button class="order-btn" data-i18n="order_btn">Buyurtma berish</button>
+            </div>
+            <div class="maxsus01 menu-item" data-category="foods">
+<img src="osh.jpg.jpg" alt="maxsus">
+<h3 data-i18n="title_osh">osh</h3>
+<p data-i18n="desc_osh">An'anaviy to'y oshi</p>
+<span class="price">25 000 so'm</span>
+<button class="order-btn" data-i18n="order_btn">Buyurtma berish</button>
+            </div>
+
+
+    <!-- Admin Modal Oynasi (Yangi taom qo'shish) -->
+    <div id="admin-modal" class="admin-modal">
+        <div class="admin-content">
+            <h2 style="text-align:center; color:chocolate;">Yangi Taom</h2>
+            <input type="text" id="new-name" placeholder="Nomi">
+            <input type="text" id="new-desc" placeholder="Tavsifi">
+            <input type="number" id="new-price" placeholder="Narxi (so'm)">
+            <select id="new-cat">
+                <option value="foods">Taom</option>
+                <option value="drinks">Ichimlik</option>
+                <option value="desserts">Desert</option>
+                <option value="salads">Salad</option>
+                <option value="soups">Sous</option>
+                <option value="snacks">Snack</option>
+            </select>
+            <input type="file" id="new-img" accept="image/*">
+            <button onclick="saveNewItem()" style="background:green; color:white; padding:10px; border:none; border-radius:5px; cursor:pointer;">Saqlash</button>
+            <button onclick="closeAdmin()" style="background:red; color:white; padding:10px; border:none; border-radius:5px; cursor:pointer;">Yopish</button>
+        </div>
+    </div>
+    <div class="Ichimliklar01 menu-item" data-category="drinks">
+<img src="Fanta.jpg" alt="fanta">
+<h3 data-i18n="title_coffee">Fanta</h3>
+<p data-i18n="desc_coffee">Lorem ipsum dolor sit amet.</p>
+<span class="price">14 000 so'm</span>
+<button class="order-btn" data-i18n="order_btn">Buyurtma berish</button>
+            </div>    
+            <div class="Ichimliklar01 menu-item" data-category="drinks">
+<img src="cola.jpg" alt="cola">
+<h3 data-i18n="title_coffee">cola</h3>
+<p data-i18n="desc_coffee">Lorem ipsum dolor sit amet.</p>
+<span class="price">15 000 so'm</span>
+<button class="order-btn" data-i18n="order_btn">Buyurtma berish</button>
+            </div>
+            <div class="Ichimliklar01 menu-item" data-category="drinks">
+<img src="pepsi.jpg" alt="pepsi">
+<h3 data-i18n="title_coffee">pepsi</h3>
+<p data-i18n="desc_coffee">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Alias, at.</p>
+<span class="price">15 000 so'm</span>
+<button class="order-btn" data-i18n="order_btn">Buyurtma berish</button>
+            </div>
+            <div class="Ichimliklar01 menu-item" data-category="drinks">
+<img src="sprite.jpg" alt="sprite">
+<h3 data-i18n="title_coffee">sprite</h3>
+<p data-i18n="desc_coffee">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Alias, at.</p>
+<span class="price">12 000 so'm</span>
+<button class="order-btn" data-i18n="order_btn">Buyurtma berish</button>
+            </div>
+
+<!-- Murojaat tugmalari (Telegram & Instagram) -->
+<div class="contact-buttons">
+    <p class="creator-text">Yaratuvchi: Ramziddin<br>Web sayt, telegram bot yasab beriladi.<br>Zakaz bo'lsa ilova ham.</p>
+    <div class="btn-row">
+        <a href="https://t.me/Ramziddin_0102" target="_blank" class="contact-btn telegram"><i class="fab fa-telegram"></i></a>
+        <a href="https://instagram.com/_ramzcik_o1" target="_blank" class="contact-btn instagram"><i class="fab fa-instagram"></i></a>
+    </div>
+</div>
+
+
+
+
+</body>
+</html>

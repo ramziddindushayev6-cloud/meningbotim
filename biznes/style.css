@@ -1,0 +1,286 @@
+body{
+    background-color: #262626;
+}
+.resto1{
+    display: inline-block;
+    color: chocolate;
+    font-size: 50px;
+    text-shadow: 0 0 10px rgb(0, 0, 0); /* Matn uchun soya */
+    transition: transform 0.3s ease; /* Harakat silliq bo'lishi uchun */
+}
+
+.resto1:hover {
+    transform: translateY(-10px); /* Sichqoncha borganda ko'tarilish */
+}.FiltersMenu button{
+    font-size: 15px;
+    border-radius: 17%;
+    margin: 15px;
+    border:0;
+    color: chocolate;
+    background: cornsilk;
+    height: 50px;
+    transition: transform 0.3s ease;
+}
+    .FiltersMenu button:hover{
+        transform: translateY(-10px);
+    }
+
+.menu_grid {
+    display: flex; /* Elementlarni yonma-yon joylashtiradi */
+    flex-wrap: wrap; /* Sig'maganlarini keyingi qatorga o'tkazadi */
+    gap: 30px; /* Kartochkalar orasidagi masofa */
+    justify-content: center; /* Markazga tekislash */
+    padding: 20px;
+}
+.Ovqatlar01, .Ichimliklar01, .Ovqatlar02,.Salad01,.maxsus01,.sous01,.qoshimcha01,.Desert01 {
+    position: relative; /* Tugma joylashuvi uchun kerak */
+    background-color: #3e3e3e;
+    padding: 15px;
+    border-radius: 15px;
+    flex-basis: 300px; /* Har bir kartochkaning kengligi */
+    text-align: center;
+    color: beige;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.Ovqatlar01 img, .Ichimliklar01 img, .Ovqatlar02 img ,.Salad01 img, .Deseert01 img,.maxsus01 img,.sous01 img,.qoshimcha01 img{
+    width: 100%; /* Rasm o'z konteynerini to'liq egallaydi */
+    height: 200px; /* Hamma rasm bir xil balandlikda bo'ladi */
+    object-fit: cover; /* Rasm cho'zilib ketmasligi uchun */
+    border-radius: 20px; /* Burchaklarini aylana qilish (shakli) */
+    margin-bottom: 10px;
+    transition: transform 0.3s ease; /* Silliq o'zgarish uchun */
+}
+.Ovqatlar01 img:hover, .Ichimliklar01 img:hover, .Ovqatlar02 img:hover, .Salad01 img:hover,.maxsus01 img:hover,.sous01 img:hover,.qoshimcha01 img:hover,.Desert01 img:hover{
+    transform: scale(1.05); /* Sichqoncha borganda rasm 5% ga kattalashadi */
+}
+.price {
+    color: coral;
+    font-size: 25px;
+}
+.Ichimliklar01 img {
+    width: 100%; /* Rasm konteynerga moslashadi */
+    height: 200px; /* Hamma rasm bir xil balandlikda bo'ladi */
+    object-fit: cover; /* Rasm cho'zilib ketmasligi uchun */
+    border-radius: 20px; /* Burchaklarini aylana qilish (shakli) */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Chiroyli soya qo'shish */
+    margin-bottom: 10px;
+    transition: transform 0.3s ease; /* Silliq o'zgarish uchun */
+}
+.Ovqatlar02 img {
+    width: 100%; /* Rasm konteynerga moslashadi */
+    height: 200px; /* Hamma rasm bir xil balandlikda bo'ladi */
+    object-fit: cover; /* Rasm cho'zilib ketmasligi uchun */
+    border-radius: 20px; /* Burchaklarini aylana qilish (shakli) */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Chiroyli soya qo'shish */
+    margin-bottom: 10px;
+}
+.Salad01 img{
+    width: 100%; /* Rasm konteynerga moslashadi */
+    height: 200px; /* Hamma rasm bir xil balandlikda bo'ladi */
+    object-fit: cover; /* Rasm cho'zilib ketmasligi uchun */
+    border-radius: 20px; /* Burchaklarini aylana qilish (shakli) */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Chiroyli soya qo'shish */
+    margin-bottom: 10px
+}
+.maxsus img{
+    width: 100%; /* Rasm konteynerga moslashadi */
+    height: 200px; /* Hamma rasm bir xil balandlikda bo'ladi */
+    object-fit: cover; /* Rasm cho'zilib ketmasligi uchun */
+    border-radius: 20px; /* Burchaklarini aylana qilish (shakli) */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Chiroyli soya qo'shish */
+    margin-bottom: 10px
+}
+.sous img{
+    width: 100%; /* Rasm konteynerga moslashadi */
+    height: 200px; /* Hamma rasm bir xil balandlikda bo'ladi */
+    object-fit: cover; /* Rasm cho'zilib ketmasligi uchun */
+    border-radius: 20px; /* Burchaklarini aylana qilish (shakli) */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Chiroyli soya qo'shish */
+    margin-bottom: 10px
+}
+.qoshimcha img{
+    width: 100%; /* Rasm konteynerga moslashadi */
+    height: 200px; /* Hamma rasm bir xil balandlikda bo'ladi */
+    object-fit: cover; /* Rasm cho'zilib ketmasligi uchun */
+    border-radius: 20px; /* Burchaklarini aylana qilish (shakli) */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Chiroyli soya qo'shish */
+    margin-bottom: 10px
+}
+.Desert01 img{
+    width: 100%; /* Rasm konteynerga moslashadi */
+    height: 200px; /* Hamma rasm bir xil balandlikda bo'ladi */
+    object-fit: cover; /* Rasm cho'zilib ketmasligi uchun */
+    border-radius: 20px; /* Burchaklarini aylana qilish (shakli) */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Chiroyli soya qo'shish */
+    margin-bottom: 10px
+}
+
+.search {
+    width: 20%;
+    padding: 10px;
+    margin: 10px auto;
+    display: block;
+    border-radius: 25px;
+    border: none;
+    font-size: 18px;
+    outline: none;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+.Ovqatlar01 button,.Ichimliklar01 button,.Ovqatlar02 button,.Salad01 button,.maxsus01 button,.sous01 button,.qoshimcha01 button,.Desert01 button{
+border: 0;
+background: red;
+border-radius: 5%;
+color: white;
+font-size: 25px;
+}
+.Ovqatlar01 button:hover,.Ichimliklar01 button:hover,.Ovqatlar02 button:hover,.Salad01 button:hover,.maxsus01 button:hover,.sous01 button:hover,.qoshimcha01 button:hover,.Desert01 button:hover{
+    transform: scale(1.1);
+    background-color: #28a745; /* Yashil rang */
+    cursor: pointer;
+}
+
+/* Yangi qo'shiladigan + 1 - tugmalari uchun stil */
+.qty-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+.qty-btn {
+    background-color: #28a745; /* Yashil fon */
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.qty-count {
+    font-size: 22px;
+    color: white;
+    font-weight: bold;
+}
+
+/* Tilni tanlash tugmasi */
+#lang-select {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    background-color: cornsilk;
+    color: chocolate;
+    font-weight: bold;
+    cursor: pointer;
+    outline: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Admin Panel Tugmasi */
+#admin-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    background-color: #333;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Admin Modal Oynasi */
+.admin-modal {
+    display: none; /* Boshida yashirin */
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.8);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+.admin-content {
+    background: cornsilk;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.admin-content input, .admin-content select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* O'chirish tugmasi stili */
+.delete-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    z-index: 10;
+}
+
+/* Murojaat tugmalari (Telegram & Instagram) */
+.contact-buttons {
+    position: relative;
+    width: 100%; /* Butun ekran kengligini egallaydi, shunda yoniga hech narsa chiqmaydi */
+    clear: both; /* Yuqoridagi elementlardan ajratadi */
+    padding: 20px;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column; /* Yozuv tepada, tugma pastda turishi uchun */
+    align-items: flex-start; /* Chap tomonga tekislash */
+    gap: 10px;
+    z-index: 10;
+    font-size: 40px;
+}
+
+.creator-text {
+    color: white;
+    font-size: 20px;
+    line-height: 1.5;
+    font-weight: bold;
+}
+
+.btn-row {
+    display: flex;
+    gap: 15px;
+}
+
+.contact-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 15%; /* 50% edi, endi sal to'rtburchakroq bo'ldi */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 26px;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+    font-size: 40px;
+}
+.contact-btn:hover {
+    transform: translateY(-5px); /* Sichqoncha borganda biroz ko'tariladi */
+}
+.telegram {
+    background-color: #0088cc;
+}
+.instagram {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
